@@ -1,0 +1,2 @@
+# GroupBuangan
+MANUSIA KURANG BERUNTUNG
